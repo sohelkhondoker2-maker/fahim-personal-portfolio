@@ -19,6 +19,7 @@ export const site = {
  principle:"I believe technology is most powerful when it helps people, strengthens institutions and creates meaningful opportunities.",
  vision:"My vision is to build meaningful organizations and digital solutions that create opportunities, empower people and contribute to sustainable development. I believe technology, education, healthcare and institutional innovation can work together to create lasting positive impact.",
  portrait:"/images/portrait-1.webp",
+ shareImage:"/images/og-cover.png",
  aboutPhoto:"/images/portrait-5.webp",
 
  // গুগল ও ফেসবুক শেয়ারে যা দেখাবে (Search and social sharing)
@@ -31,16 +32,18 @@ export const site = {
 // খালি "" রাখলে সাইটে দেখাবে না। এখানে যা লিখবেন তা সবাই দেখতে পাবে।
 export const contact = {
  location:"Bangladesh",
- email:"",
- phone:"",
+ email:"ceo@nusaifait.edu.bd",
+ phones:["+880 1761 267995","+880 1768 604673"],
+ whatsapp:"8801761267995",
+ // icon: ফুটারে গোল আইকন দেখাতে public/images/social/ থেকে ছবি দিন।
  // personal:true দিলে গুগলকে জানানো হয় যে এটি আপনার নিজস্ব প্রোফাইল।
  links:[
-  {label:"Facebook",url:"https://www.facebook.com/skfahim.mu",personal:true},
-  {label:"Medicare Group on Facebook",url:"https://www.facebook.com/profile.php?id=61551977660903"},
-  {label:"Medicare Education Group on LinkedIn",url:"https://www.linkedin.com/company/medicare-education-group/"},
-  {label:"NUSAIFA IT on Facebook",url:"https://www.facebook.com/share/19gXs9EL3N/"},
-  {label:"SK Fahim Creation on YouTube",url:"https://www.youtube.com/@skfahimcreation",personal:true},
-  // উদাহরণ: {label:"LinkedIn",url:"https://www.linkedin.com/in/...",personal:true},
+  {label:"Facebook",url:"https://www.facebook.com/skfahim.mu",icon:"/images/social/facebook.webp",personal:true},
+  {label:"LinkedIn",url:"https://www.linkedin.com/in/sohel-khondoker-fahim-9729aa1a2",icon:"/images/social/linkedin.webp",personal:true},
+  {label:"X (Twitter)",url:"https://x.com/SohelKhondokerx",personal:true},
+  {label:"YouTube",url:"https://www.youtube.com/@skfahimcreation",personal:true},
+  {label:"NUSAIFA IT",url:"https://nusaifait.edu.bd/"},
+  {label:"Medicare Group",url:"https://medicare.edu.bd/"},
  ],
 };
 
