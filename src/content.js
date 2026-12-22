@@ -63,7 +63,7 @@ export const institutions = [
   type:"HEALTH EDUCATION",
   position:"Managing Director (MD)",
   desc:"A nursing education and skills-development institution in Kurigram, established in 2022, offering BSc in Nursing, Diploma in Nursing Science & Midwifery, and skills-development training.",
-  logo:"https://mnmc.edu.bd/nursing-logo.png",
+  logo:"/images/logo-mnmc.webp",
   url:"https://mnmc.edu.bd/",
   tags:["Nursing","Midwifery","Health Education"]
  },
