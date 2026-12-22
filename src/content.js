@@ -35,6 +35,7 @@ export const contact = {
  phone:"",
  // personal:true দিলে গুগলকে জানানো হয় যে এটি আপনার নিজস্ব প্রোফাইল।
  links:[
+  {label:"Facebook",url:"https://www.facebook.com/skfahim.mu",personal:true},
   {label:"Medicare Group on Facebook",url:"https://www.facebook.com/profile.php?id=61551977660903"},
   {label:"Medicare Education Group on LinkedIn",url:"https://www.linkedin.com/company/medicare-education-group/"},
   {label:"NUSAIFA IT on Facebook",url:"https://www.facebook.com/share/19gXs9EL3N/"},
