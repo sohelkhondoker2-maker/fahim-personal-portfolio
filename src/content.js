@@ -148,8 +148,8 @@ export const journey = [
 // ---- শিক্ষাগত যোগ্যতা (Education) ----
 // draft:true থাকলে লাইভ সাইটে দেখাবে না। তথ্য নিশ্চিত হলে draft:true মুছে দিন।
 export const education = [
- {degree:"Master of Public Health (MPH)",field:"Nutrition",institute:"",year:"",draft:true},
- {degree:"Bachelor's degree",field:"Public Health Nutrition",institute:"",year:"",draft:true},
+ {degree:"Master of Public Health (MPH)",field:"Nutrition",institute:"Independent University, Bangladesh (IUB)",year:""},
+ {degree:"Bachelor of Science (BSc)",field:"Public Health Nutrition",institute:"Primeasia University",year:""},
  {degree:"Post-diploma",field:"",institute:"",year:"",draft:true},
 ];
 
