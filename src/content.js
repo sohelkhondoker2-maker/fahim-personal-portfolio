@@ -12,8 +12,8 @@
 // ---- পরিচিতি (Profile) ----
 export const site = {
  name:"MD Sohel Khondoker Fahim",
- roles:"CEO — NUSAIFA IT · Founder — Medicare Group · MD — MNMC",
- jobTitle:"CEO of NUSAIFA IT; Founder of Medicare Group; Managing Director of Medicare Nursing & Medical College",
+ roles:"Founder & Managing Director — Medicare Group · CEO — NUSAIFA IT · Managing Director — MNMC · Director — Sohel Nursery",
+ jobTitle:"Founder & Managing Director of Medicare Group; CEO of NUSAIFA IT; Managing Director of Medicare Nursing & Midwifery College; Director of Sohel Nursery",
  tagline:"Building Organizations. Empowering People. Transforming Through Technology.",
  intro:"A technology-driven entrepreneur focused on institutional development, digital innovation, education, healthcare and sustainable organizational growth.",
  principle:"I believe technology is most powerful when it helps people, strengthens institutions and creates meaningful opportunities.",
@@ -24,7 +24,7 @@ export const site = {
  // গুগল ও ফেসবুক শেয়ারে যা দেখাবে (Search and social sharing)
  url:"https://fahim.nusaifait.edu.bd",
  pageTitle:"MD Sohel Khondoker Fahim | Institutional Leadership & Technology",
- metaDescription:"The professional portfolio of MD Sohel Khondoker Fahim — CEO of NUSAIFA IT, Founder of Medicare Group and Managing Director of MNMC focused on institutional development and digital transformation."
+ metaDescription:"The professional portfolio of MD Sohel Khondoker Fahim — Founder & Managing Director of Medicare Group, CEO of NUSAIFA IT, Managing Director of MNMC and Director of Sohel Nursery, focused on institutional development and digital transformation."
 };
 
 // ---- যোগাযোগ (Contact) ----
@@ -39,7 +39,7 @@ export const contact = {
   {label:"Medicare Group on Facebook",url:"https://www.facebook.com/profile.php?id=61551977660903"},
   {label:"Medicare Education Group on LinkedIn",url:"https://www.linkedin.com/company/medicare-education-group/"},
   {label:"NUSAIFA IT on Facebook",url:"https://www.facebook.com/share/19gXs9EL3N/"},
-  {label:"SK Fahim Creation on YouTube",url:"https://www.youtube.com/@skfahimcreation"},
+  {label:"SK Fahim Creation on YouTube",url:"https://www.youtube.com/@skfahimcreation",personal:true},
   // উদাহরণ: {label:"LinkedIn",url:"https://www.linkedin.com/in/...",personal:true},
  ],
 };
@@ -56,14 +56,14 @@ export const institutions = [
  {
   name:"Medicare Group",
   type:"GROUP LEADERSHIP",
-  position:"Founder",
+  position:"Founder & Managing Director",
   desc:"A group of seven institutions in Kurigram, Rangpur and Dhaka, spanning nursing and medical education, technical and vocational training, healthcare and information technology.",
   logo:"/images/logo-medicare-group.webp",
   url:"https://medicare.edu.bd/",
   tags:["Education","Healthcare","Skills & TVET","Technology","Environment"]
  },
  {
-  name:"Medicare Nursing & Medical College (MNMC)",
+  name:"Medicare Nursing & Midwifery College (MNMC)",
   type:"HEALTH EDUCATION",
   position:"Managing Director (MD)",
   desc:"A nursing education and skills-development institution in Kurigram, established in 2022, offering BSc in Nursing, Diploma in Nursing Science & Midwifery, and skills-development training. Registered with BNMC and NSDA, and affiliated with Rajshahi Medical University.",
@@ -74,7 +74,7 @@ export const institutions = [
  {
   name:"Sohel Nursery",
   type:"NURSERY & ENVIRONMENT",
-  position:"Institutional portfolio",
+  position:"Director",
   desc:"A Rangpur nursery established in 1994, growing 750+ plant species across 15 acres and supplying saplings to households, institutions and plantation projects. First place, National Tree Plantation Award 2024 (private nursery category).",
   logo:"/images/logo-sohel-nursery.webp",
   url:"https://sohelnursery.com/",
@@ -140,6 +140,14 @@ export const journey = [
  ["Technology & digital platform development","Developing web platforms and systems around real operational needs."],
  ["Institutional digital transformation","Connecting workflows, information and services through technology."],
  ["AI-assisted technology initiatives","Exploring document integrity, verification and responsible automation."],
+];
+
+// ---- শিক্ষাগত যোগ্যতা (Education) ----
+// draft:true থাকলে লাইভ সাইটে দেখাবে না। তথ্য নিশ্চিত হলে draft:true মুছে দিন।
+export const education = [
+ {degree:"Master of Public Health (MPH)",field:"Nutrition",institute:"",year:"",draft:true},
+ {degree:"Bachelor's degree",field:"Public Health Nutrition",institute:"",year:"",draft:true},
+ {degree:"Post-diploma",field:"",institute:"",year:"",draft:true},
 ];
 
 // ---- গ্যালারি (Gallery): cat দিয়ে ফিল্টার বাটন তৈরি হয় ----
