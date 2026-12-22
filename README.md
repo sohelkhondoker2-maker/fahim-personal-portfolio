@@ -17,6 +17,8 @@ React + Vite দিয়ে তৈরি ব্যক্তিগত পোর�
 | ইমেইল, ফোন, ঠিকানা, সোশ্যাল লিংক | `contact` |
 | আমার সম্পর্কে | `about` |
 | প্রতিষ্ঠান | `institutions` |
+| পুরস্কার ও স্বীকৃতি | `recognition` |
+| সংখ্যায় অর্জন | `impact` |
 | দক্ষতা | `expertise` |
 | প্রকল্প | `projects` |
 | প্রযুক্তি | `technologies` |

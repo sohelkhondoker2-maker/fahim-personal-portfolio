@@ -33,11 +33,14 @@ export const contact = {
  location:"Bangladesh",
  email:"",
  phone:"",
+ // personal:true দিলে গুগলকে জানানো হয় যে এটি আপনার নিজস্ব প্রোফাইল।
  links:[
-  {label:"NUSAIFA IT",url:"https://nusaifait.edu.bd/"},
-  {label:"Medicare Group",url:"https://medicare.edu.bd/"},
-  // উদাহরণ: {label:"LinkedIn",url:"https://www.linkedin.com/in/..."},,
- ]
+  {label:"Medicare Group on Facebook",url:"https://www.facebook.com/profile.php?id=61551977660903"},
+  {label:"Medicare Education Group on LinkedIn",url:"https://www.linkedin.com/company/medicare-education-group/"},
+  {label:"NUSAIFA IT on Facebook",url:"https://www.facebook.com/share/19gXs9EL3N/"},
+  {label:"SK Fahim Creation on YouTube",url:"https://www.youtube.com/@skfahimcreation"},
+  // উদাহরণ: {label:"LinkedIn",url:"https://www.linkedin.com/in/...",personal:true},
+ ],
 };
 
 // ---- আমার সম্পর্কে (About): প্রতিটি লাইন একটি অনুচ্ছেদ ----
@@ -53,7 +56,7 @@ export const institutions = [
   name:"Medicare Group",
   type:"GROUP LEADERSHIP",
   position:"Founder",
-  desc:"An institutional group working across education and training, healthcare services, skills development, information technology and environmental initiatives.",
+  desc:"A group of seven institutions in Kurigram, Rangpur and Dhaka, spanning nursing and medical education, technical and vocational training, healthcare and information technology.",
   logo:"/images/logo-medicare-group.webp",
   url:"https://medicare.edu.bd/",
   tags:["Education","Healthcare","Skills & TVET","Technology","Environment"]
@@ -62,7 +65,7 @@ export const institutions = [
   name:"Medicare Nursing & Medical College (MNMC)",
   type:"HEALTH EDUCATION",
   position:"Managing Director (MD)",
-  desc:"A nursing education and skills-development institution in Kurigram, established in 2022, offering BSc in Nursing, Diploma in Nursing Science & Midwifery, and skills-development training.",
+  desc:"A nursing education and skills-development institution in Kurigram, established in 2022, offering BSc in Nursing, Diploma in Nursing Science & Midwifery, and skills-development training. Registered with BNMC and NSDA, and affiliated with Rajshahi Medical University.",
   logo:"/images/logo-mnmc.webp",
   url:"https://mnmc.edu.bd/",
   tags:["Nursing","Midwifery","Health Education"]
@@ -71,7 +74,7 @@ export const institutions = [
   name:"Sohel Nursery",
   type:"NURSERY & ENVIRONMENT",
   position:"Institutional portfolio",
-  desc:"A nursery and tree-plantation identity represented by its original emblem, including the “Since 1994” mark.",
+  desc:"A Rangpur nursery established in 1994, growing 750+ plant species across 15 acres and supplying saplings to households, institutions and plantation projects. First place, National Tree Plantation Award 2024 (private nursery category).",
   logo:"/images/logo-sohel-nursery.webp",
   url:"https://sohelnursery.com/",
   tags:["Nursery","Tree Plantation","Environment"]
@@ -80,11 +83,25 @@ export const institutions = [
   name:"NUSAIFA IT",
   type:"TECHNOLOGY & DIGITAL SYSTEMS",
   position:"Chief Executive Officer (CEO)",
-  desc:"An independently operated technology concern focused on digital infrastructure, training and education systems, custom software and institutional digital transformation.",
+  desc:"A technology concern of Medicare Group building bilingual management software for training, nursing and education institutions, from admissions and attendance to QR-verified certificates and project reporting.",
   logo:"/images/logo-nusaifa-it.webp",
   url:"https://nusaifait.edu.bd/",
   tags:["Software","Digital Platforms","TVET Systems","AI & Verification"]
  },
+];
+
+// ---- স্বীকৃতি ও প্রভাব (Recognition & impact) ----
+// তথ্যসূত্র: sohelnursery.com, medicare.edu.bd, nusaifait.edu.bd (ডিসেম্বর ২০২৬)। সংখ্যা বদলালে এখানে হালনাগাদ করুন।
+export const recognition = [
+ {year:"2024",title:"National Tree Plantation Award: 1st place",org:"Sohel Nursery",desc:"First in Bangladesh in the private nursery category, awarded by the Ministry of Environment, Forest and Climate Change. Presented in June 2025."},
+ {year:"2022 & 2024",title:"Rangpur Divisional Tree Fair: 3rd place",org:"Sohel Nursery",desc:"Placed third at the divisional tree fair in both years."},
+ {year:"Project",title:"337,650 saplings for the SONGO project",org:"Sohel Nursery",desc:"Supplied to the European Union-supported project through RDRS Bangladesh and CODEC."},
+];
+export const impact = [
+ {value:"7",label:"institutions in Medicare Group"},
+ {value:"750+",label:"students across the group"},
+ {value:"25+",label:"courses offered"},
+ {value:"50+",label:"institutions using NUSAIFA IT"},
 ];
 
 // ---- দক্ষতা (Expertise): ["শিরোনাম","বিবরণ"] ----
